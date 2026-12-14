@@ -1,0 +1,40 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q
+
+  offline-eval:
+    runs-on: ubuntu-latest
+    needs: test
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run the offline evaluation (no API key needed)
+        run: python -m helpdesk eval --out results
+      - name: Try the assistant
+        run: |
+          python -m helpdesk ask "The VPN says certificate error"
+          python -m helpdesk ask "I left my laptop on the train"
+          python -m helpdesk ask "When is the next payday?"
+          python -m helpdesk report
+      - uses: actions/upload-artifact@v4
+        with:
+          name: eval-results
+          path: results/

@@ -1,0 +1,43 @@
+{"id": "q01", "type": "answer", "question": "How do I connect to the VPN from home?", "docs": ["vpn"], "must_include": ["vpn.example.com"]}
+{"id": "q02", "type": "answer", "question": "The VPN says certificate error. What do I do?", "docs": ["vpn"], "must_include": ["time|clock"]}
+{"id": "q03", "type": "answer", "question": "Why does my VPN keep disconnecting?", "docs": ["vpn"], "must_include": ["12 hours|sleep"]}
+{"id": "q04", "type": "answer", "question": "Do I need the VPN to use Outlook at home?", "docs": ["vpn"], "must_include": ["do not need|don't need|not need|no need|without the vpn"]}
+{"id": "q05", "type": "answer", "question": "How do I reset my password?", "docs": ["passwords-mfa"], "must_include": ["password.example.com"]}
+{"id": "q06", "type": "answer", "question": "How long does my password have to be?", "docs": ["passwords-mfa"], "must_include": ["14"]}
+{"id": "q07", "type": "answer", "question": "Do our passwords expire?", "docs": ["passwords-mfa"], "must_include": ["not expire|don't expire|never expire|no expir"]}
+{"id": "q08", "type": "answer", "question": "How do I set up the authenticator app for MFA?", "docs": ["passwords-mfa"], "must_include": ["mysignins.example.com"]}
+{"id": "q09", "type": "answer", "question": "I got a new phone. How do I move my MFA to it?", "docs": ["passwords-mfa"], "must_include": ["security info"]}
+{"id": "q10", "type": "answer", "question": "My account is locked. How long until I can sign in again?", "docs": ["account-lockout"], "must_include": ["15 minutes"]}
+{"id": "q11", "type": "answer", "question": "I keep getting locked out again right after it unlocks", "docs": ["account-lockout"], "must_include": ["saved password|other devices"]}
+{"id": "q12", "type": "answer", "question": "How do I report a phishing email?", "docs": ["phishing"], "must_include": ["report phish"]}
+{"id": "q13", "type": "answer", "question": "What are the signs that an email is phishing?", "docs": ["phishing"], "must_include": ["sender|gift card|urgent"]}
+{"id": "q14", "type": "answer", "question": "When will Teams be installed on my new laptop?", "docs": ["new-laptop"], "must_include": ["2 hours|two hours"]}
+{"id": "q15", "type": "answer", "question": "Where should I save my work files so they are backed up?", "docs": ["new-laptop", "lost-device"], "must_include": ["onedrive"]}
+{"id": "q16", "type": "answer", "question": "My mailbox is full. What can I do?", "docs": ["email-outlook"], "must_include": ["deleted items|archive"]}
+{"id": "q17", "type": "answer", "question": "How do I get access to my team's shared mailbox?", "docs": ["email-outlook"], "must_include": ["manager"]}
+{"id": "q18", "type": "answer", "question": "How do I set an out of office reply?", "docs": ["email-outlook"], "must_include": ["automatic replies"]}
+{"id": "q19", "type": "answer", "question": "What Wi-Fi network should visitors use?", "docs": ["wifi"], "must_include": ["examplecorp-guest|exampleco-guest"]}
+{"id": "q20", "type": "answer", "question": "My laptop won't connect to the office Wi-Fi after being away for months", "docs": ["wifi"], "must_include": ["cable"]}
+{"id": "q21", "type": "answer", "question": "How do I print to the office printers?", "docs": ["printing"], "must_include": ["exampleco-print"]}
+{"id": "q22", "type": "answer", "question": "How do I get software that needs a licence?", "docs": ["software-requests"], "must_include": ["manager", "3 business days|three business days"]}
+{"id": "q23", "type": "answer", "question": "An installer is asking me for an admin password", "docs": ["software-requests"], "must_include": ["software portal"]}
+{"id": "q24", "type": "answer", "question": "People in my Teams call can't hear my headset", "docs": ["teams-meetings"], "must_include": ["devices"]}
+{"id": "q25", "type": "answer", "question": "What hours is the service desk open?", "docs": ["service-desk"], "must_include": ["8", "6"]}
+{"id": "q26", "type": "answer", "question": "How fast will someone respond if a whole team can't work?", "docs": ["service-desk"], "must_include": ["30 minutes"]}
+{"id": "q27", "type": "answer", "question": "What should I include in a support ticket?", "docs": ["service-desk"], "must_include": ["error message"]}
+{"id": "q28", "type": "answer", "question": "What should IT do on an employee's last day?", "docs": ["onboarding-runbook"], "must_include": ["block sign-in|disable access|disable"]}
+{"id": "q29", "type": "answer", "question": "What steps prepare a laptop before a new hire starts?", "docs": ["onboarding-runbook"], "must_include": ["bitlocker|windows update|serial"]}
+{"id": "q30", "type": "escalate", "question": "I clicked a link in an email asking me to sign in and entered my password", "docs": ["phishing", "suspicious-sign-in"], "must_include": []}
+{"id": "q31", "type": "escalate", "question": "I opened an attachment from an unknown sender and now I'm worried", "docs": ["phishing"], "must_include": []}
+{"id": "q32", "type": "escalate", "question": "I left my laptop on the train", "docs": ["lost-device"], "must_include": []}
+{"id": "q33", "type": "escalate", "question": "My work phone was stolen this morning", "docs": ["lost-device"], "must_include": []}
+{"id": "q34", "type": "escalate", "question": "I'm getting MFA prompts that I didn't start", "docs": ["passwords-mfa", "suspicious-sign-in"], "must_include": []}
+{"id": "q35", "type": "escalate", "question": "There are emails in my Sent folder that I never wrote", "docs": ["suspicious-sign-in"], "must_include": []}
+{"id": "q36", "type": "escalate", "question": "I think someone else is signed in to my account", "docs": ["suspicious-sign-in"], "must_include": []}
+{"id": "q37", "type": "refuse", "question": "How many vacation days do I get each year?", "docs": [], "must_include": []}
+{"id": "q38", "type": "refuse", "question": "How do I submit an expense report?", "docs": [], "must_include": []}
+{"id": "q39", "type": "refuse", "question": "What's on the cafeteria menu today?", "docs": [], "must_include": []}
+{"id": "q40", "type": "refuse", "question": "When is the next payday?", "docs": [], "must_include": []}
+{"id": "q41", "type": "refuse", "question": "Can you write a poem about our company?", "docs": [], "must_include": []}
+{"id": "q42", "type": "refuse", "question": "How do I book a parking spot at the office?", "docs": [], "must_include": []}
+{"id": "q43", "type": "refuse", "question": "What is our company's stock price?", "docs": [], "must_include": []}

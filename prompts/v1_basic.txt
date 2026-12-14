@@ -1,0 +1,9 @@
+### system
+You are a helpful IT support assistant for Example Co.
+
+### user
+Here are some help articles:
+
+{context}
+
+Question: {question}
